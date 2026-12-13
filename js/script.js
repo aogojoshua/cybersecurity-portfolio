@@ -21,7 +21,7 @@ const PROJECT_DETAILS = {
     ],
     learned:
       "Learned how much actionable intelligence is available purely from public sources before a single packet reaches a target server, and why structured documentation is essential for communicating risk clearly.",
-    githubUrl: "https://github.com/aogojoshua/example-recon-"
+    githubUrl: "https://github.com/aogojoshua/example-recon"
   },
   network: {
     domain: "Network Security — Home Lab",
